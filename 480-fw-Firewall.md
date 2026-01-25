@@ -22,4 +22,6 @@ The next thing I did was set the default route for all out going packets. This w
 
 Then for DNS, I set the correct addresses by running `set system name-server 192.168.4.4` and the same for 192.168.4.5. I also wanted DNS forwarding for any systems on my network so I ran `set service dns forwarding listen-address 10.0.17.2`, `set service dns forwarding allow from 10.0.17.0/24`, and `set service dns forwarding system`.
 
-Finally I set up NAT for the 10.0.17.0 network. This was done by running `set nat source rule 10 source address 10.0.17.0/24`, `set nat source rule 10 outbound-interface eth0`, `set nat source rule 10 translation address masquerade`, 
+After that, I set up NAT for the 10.0.17.0 network. This was done by running `set nat source rule 10 source address 10.0.17.0/24`, `set nat source rule 10 outbound-interface eth0`, and `set nat source rule 10 translation address masquerade`. 
+
+The last thing that needed to get done was changing the hostname. To do that I ran `set system host-name 480-fw-26`.
