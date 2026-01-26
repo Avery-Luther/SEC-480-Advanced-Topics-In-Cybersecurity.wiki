@@ -5,4 +5,4 @@ In this lab, I installed and configured ESXi on a SuperMicro server, created a v
 # Relevant Pages
 * [ESXi Installation](https://github.com/Avery-Luther/SYS-350/wiki/ESXi-Installation)
 * [[480-fw Firewall]]
-* [[xubuntu-wan-26]]
+* [[xubuntu-wan]]
