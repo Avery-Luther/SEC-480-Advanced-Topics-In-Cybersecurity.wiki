@@ -1,0 +1,1 @@
+xubuntu-wan is a VM that runs Xubuntu Linux that is for managing things on my internal "WAN" network. This is also the VM that I provisioned to have the master base image as for other Xubuntu VMs as a snapshot. 
