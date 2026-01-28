@@ -1,0 +1,1 @@
+dc1 is the domain controller for my network. This VM also has a sys-preped base snapshot. I was also required to use Powershell over ssh to configure Active Directory.
