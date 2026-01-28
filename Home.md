@@ -2,3 +2,5 @@ Welcome to my SEC 480 Advanced Topics In Cybersecurity Tech Journal!
 
 # Labs
 * [[Milestone 1: Hypervisor Setup]]
+* [[Milestone 2.1: Active Directory]]
+* [[Milestone 2.2: vCenter]]
