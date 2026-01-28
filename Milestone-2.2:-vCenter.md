@@ -1,0 +1,1 @@
+In this milestone, I installed vCenter on a new ESXi VM. 
