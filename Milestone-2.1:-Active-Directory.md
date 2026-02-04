@@ -1,6 +1,8 @@
 In this lab, I created a new VM that runs Windows Server 2019 that will act as my domain controller. It also has a sys-preped base snapshot for creating clones later. 
 
 # Deliverables
+## Demo Video
+[Link to the Demo Video](https://drive.google.com/file/d/1pH9980Mu7tDWHqEeOKHnRIYzp2sLMYqR/view?usp=drive_link) (Only available to Champlain faculty)
 ## Every command used to configure DC1 over SSH
 ```
 avery@xubuntu-wan:~$ ssh deployer@10.0.17.4
