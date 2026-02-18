@@ -3,4 +3,4 @@ In this lab, I installed Powershell and PowerCLI onto Xubuntu-WAN, then used the
 # Deliverables
 # Relevant Pages
 * [[PowerCLI]]
-* [[Powershell]]
+* [[Ansible]]
