@@ -3,4 +3,6 @@ In this milestone I created a Powershell module that I will keep updated with us
 [video]()
 # Relevant Pages
 * [[PowerCLI]]
-* [Code for this module]()
+* [480 Utils Powershell Module](https://github.com/Avery-Luther/SEC-480-Advanced-Topics-In-Cybersecurity/blob/main/480Utils.psm1)
+* [Sample Configuration File](https://github.com/Avery-Luther/SEC-480-Advanced-Topics-In-Cybersecurity/blob/main/480Utils.psm1)
+* [Demo Script](https://github.com/Avery-Luther/SEC-480-Advanced-Topics-In-Cybersecurity/blob/main/milestone5demo.ps1)
