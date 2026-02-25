@@ -1,4 +1,4 @@
-Ansible is a automation tool that utilizes yaml and ssh to do just about anything on large swaths of compute. 
+Ansible is an idempotent automation tool that utilizes yaml and ssh to do just about anything on large swaths of compute. This means that you define an end state with a playbook, then run that configuration against a set of endpoints to reach that end state. 
 
 # Installation
 Run the following command to install all of the dependencies.
