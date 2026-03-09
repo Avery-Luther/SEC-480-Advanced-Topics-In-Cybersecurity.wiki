@@ -7,3 +7,4 @@ Welcome to my SEC 480 Advanced Topics In Cybersecurity Tech Journal!
 * [[Milestone 3: vCenter SSO]]
 * [[Milestone 4: PowerCLI and Linked Clones]]
 * [[Milestone 5: PowerCLI: 480 Utils]]
+* [[Milestone 6: Blue Network and Intro to Ansible]]
