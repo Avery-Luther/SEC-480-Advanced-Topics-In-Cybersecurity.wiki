@@ -8,3 +8,5 @@ Welcome to my SEC 480 Advanced Topics In Cybersecurity Tech Journal!
 * [[Milestone 4: PowerCLI and Linked Clones]]
 * [[Milestone 5: PowerCLI: 480 Utils]]
 * [[Milestone 6: Blue Network and Intro to Ansible]]
+* [[Milestone 6.2: Vyos Provisioning with Ansible]]
+* [[Milestone 7: Deploying & Post Provisioning of BlueX Linux Servers]]
