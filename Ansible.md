@@ -48,3 +48,9 @@ To handle a password without putting anything into clear text use the `password`
   set_fact:
     passwordhash: "{{ password | password_hash('sha512') }}"
 ```
+# Host Configuration
+## VyOS
+
+## Rocky Linux
+
+## Ubuntu
