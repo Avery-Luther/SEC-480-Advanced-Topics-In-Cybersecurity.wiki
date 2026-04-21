@@ -188,6 +188,4 @@ Here is an example of using `vyos_config` from milestone 7:
         - set service dhcp-server shared-network-name BLUE1 subnet 10.0.5.0/24 range BLUE1-POOL start '10.0.5.75'
         - set service dhcp-server shared-network-name BLUE1 subnet 10.0.5.0/24 range BLUE1-POOL stop '10.0.5.125'
 ```
-## Rocky Linux
-
-## Ubuntu
+## Linux
