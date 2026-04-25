@@ -189,3 +189,83 @@ Here is an example of using `vyos_config` from milestone 7:
         - set service dhcp-server shared-network-name BLUE1 subnet 10.0.5.0/24 range BLUE1-POOL stop '10.0.5.125'
 ```
 ## Linux
+Linux is a little bit different from Vyos. You can run commands outright and place files onto the box, but there are also modules that can do a lot of that stuff for you.
+### Running shell commands
+Use the shell function with the command you want to run as a string. The poll and async functions in this case are used to advance the playbook without waiting for the box to come back online. Here is an example from milestone 7:
+```
+- name: bounce the box
+  shell: "sleep 5 && shutdown -r now"
+  become: yes
+  async: 1
+  poll: 0
+```
+### Creating and deleting files
+
+Dropping and deleting files can be done with the file command. Path is the file path, state should either be touch for create or absent for delete, and mode is for file permissions. Here is an example from milestone 7:
+```
+- name: create sudoers file
+  file:
+    path: "/etc/sudoers.d/480"
+    state: touch
+    mode: 0440
+  become: yes
+```
+### Modifying files
+Files can be modified in a few ways. For this class I used the block in file and line in file functions. 
+
+Block in file will add a block to the end of a file. Dest is the path of the file to be modified, create will create the file if it is not there, and block is the chunk of text that should be placed at the end of the file. Here is an example from milestone 7:
+```
+- name: Place new netplan file
+  blockinfile: 
+    dest: "/etc/netplan/00-installer-config.yaml"
+    create: true
+    block: | 
+      network:
+        ethernets:
+          ens33:
+            addresses:
+              - {{ lan_ip }}/24
+            nameservers:
+              addresses:
+                - {{ name_server }}
+                - {{ gateway }}
+            routes:
+              -to: default
+              via: {{ gateway }}
+  become: yes
+```
+Line in file will place a line in a file if it is not there. Path is the file path and line is the line to be added. Here is an example from milestone 7:
+```
+- name : add host to hosts file
+  lineinfile:
+    path: /etc/hosts
+    line: "127.0.1.1 {{ hostname }}"
+  become: yes
+
+```
+### NMCLI
+If you are using a redhat or rocky based distro, you can use the NMCLI function to change IP settings. Here is an example from milestone 7:
+```
+- name: run nmcli
+  nmcli:
+    conn_name: "{{ device }}"
+    ip4: "{{ lan_ip }}/24"
+    gw4: "{{ gateway }}"
+    state: present
+    type: ethernet
+    dns4:
+      - "{{ name_server}}"
+      - "{{ gateway }}"
+    method4: manual
+  become: yes
+```
+### Setting hostnames
+You can set a host name on most Linux systems with the hostname function. Here is an example from milestone 7:
+```
+- name: set hostname
+  hostname:
+    name: "{{ hostname }}" 
+  become: yes
+```
+### Become (elevating privileges) 
+Adding `become: yes` to the end of your play will run it as root.
